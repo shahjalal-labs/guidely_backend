@@ -69,7 +69,8 @@ Authorization: {{tempToken}}
 
 # Complete Profile (Mentee Example)
 POST {{port8012}}/auth/complete-profile
-Authorization: {{ashsrasu}}
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NWU3MGU4YThmM2JlOTZmZWNlNmM2YyIsImVtYWlsIjoic2FyYUBtZXJlcG9zdC5jb20iLCJyb2xlIjoiTUVOVEVFIiwiaWF0IjoxNzY3Nzk2OTY4LCJleHAiOjE3NjkwOTI5Njh9.5AfVcMVvcYG7AN9kiPQt7pMyG8itCMcrEadOc7r9yfo
+
 Content-Type: application/json
 
 {

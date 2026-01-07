@@ -7,6 +7,7 @@ import { bullBoardRouter } from "./jobs/bullBoard";
 import basicAuth from "express-basic-auth";
 import { entryMessage } from "./app/middlewares/entry";
 import { notFound } from "./app/middlewares/notFound";
+import prisma from "./shared/prisma";
 
 const app: Application = express();
 app.use(cors());
@@ -26,6 +27,20 @@ app.use(
   }),
   bullBoardRouter,
 );
+
+app.delete("/api/v1/delete", (req, res) => {
+  const deleteEndgoals = prisma.checklistEndGoal.deleteMany({
+    where: {
+      userId: "",
+    },
+  });
+
+  const deleteUser = prisma.user.delete({
+    where: {
+      id: "",
+    },
+  });
+});
 
 // Global Error Handler
 app.use(GlobalErrorHandler);
