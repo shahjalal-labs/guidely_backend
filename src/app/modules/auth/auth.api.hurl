@@ -3,7 +3,7 @@ SjAbc1@Bad
 
 # email password  login
 
-POST {{port6011}}/auth/login
+POST {{port8012}}/auth/login
 
 {
   "email":"rasu@merepost.com",
@@ -13,7 +13,7 @@ POST {{port6011}}/auth/login
 
 # auth login / google login
 
-POST {{port6011}}/auth/auth-login
+POST {{port8012}}/auth/auth-login
 {
   "email":"sara@merepost.com",
   "fullname":"Sara Ahmed",
@@ -22,36 +22,36 @@ POST {{port6011}}/auth/auth-login
 
 # upload profile image file
 
-PACTH {{port6011}}/auth/profile-image
+PACTH {{port8012}}/auth/profile-image
 Authorization: {{ashRaisa}}
 
 
 # get my profile
-GET {{port6011}}/auth/profile
+GET {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 
 
 
 # get other profile
 # profile/userId
-GET {{port6011}}/auth/profile/694a39873340ac9b4e138239
+GET {{port8012}}/auth/profile/694a39873340ac9b4e138239
 Authorization: {{ashRaisa}}
 
 # Delete Account
 # Note: This will permanently delete the user account and all associated data
 
-DELETE {{port6011}}/auth/delete-account
+DELETE {{port8012}}/auth/delete-account
 Authorization: {{ashEsha}}
 
 # send forgot password otp
 
-POST {{port6011}}/auth/send-forgot-otp
+POST {{port8012}}/auth/send-forgot-otp
 {
    "email":"yousufbinhadi@merepost.com" 
 }
 
 # verify forgot password otp
-POST {{port6011}}/auth/verify-forgot-otp
+POST {{port8012}}/auth/verify-forgot-otp
 {
    "email":"yousufbinhadi@merepost.com",
    "otp":"7565"
@@ -60,7 +60,7 @@ POST {{port6011}}/auth/verify-forgot-otp
 
 # reset password
 
-PATCH {{port6011}}/auth/reset-password
+PATCH {{port8012}}/auth/reset-password
 Authorization: {{tempToken}}
 {
    "newPassword":"SjAbc1@Bad"
@@ -68,7 +68,7 @@ Authorization: {{tempToken}}
 
 
 # Complete Profile (Mentee Example)
-POST {{port6011}}/auth/complete-profile
+POST {{port8012}}/auth/complete-profile
 Authorization: {{ashsrasu}}
 Content-Type: application/json
 
@@ -125,7 +125,7 @@ Content-Type: application/json
 
 ###
 # Complete Profile (Mentor Example)
-POST {{port6011}}/auth/complete-profile
+POST {{port8012}}/auth/complete-profile
 Authorization: {{accessToken}}
 Content-Type: application/json
 
@@ -168,7 +168,7 @@ Content-Type: application/json
 
 ###
 # Complete Profile (Minimal Example - MENTEE)
-POST {{port6011}}/auth/complete-profile
+POST {{port8012}}/auth/complete-profile
 Authorization: {{accessToken}}
 Content-Type: application/json
 
@@ -203,7 +203,7 @@ Content-Type: application/json
 
 ###
 # Complete Profile (Without role - uses existing role)
-POST {{port6011}}/auth/complete-profile
+POST {{port8012}}/auth/complete-profile
 Authorization: {{accessToken}}
 Content-Type: application/json
 
@@ -238,7 +238,7 @@ Content-Type: application/json
 
 ###
 # Complete Profile (For ADMIN role - optional)
-POST {{port6011}}/auth/complete-profile
+POST {{port8012}}/auth/complete-profile
 Authorization: {{accessToken}}
 Content-Type: application/json
 
@@ -287,7 +287,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Update only user fields
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -298,7 +298,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Update only profile fields
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -323,7 +323,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Update only preference fields
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -342,7 +342,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Update mixed fields
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -362,7 +362,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Clear profile image (set to empty string)
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -374,7 +374,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Clear notes
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -386,7 +386,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Invalid data (should fail validation)
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -399,7 +399,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Empty request (should fail)
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -407,7 +407,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Try to update email (should not be allowed)
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -417,7 +417,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Update availability with invalid time format
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -433,7 +433,7 @@ Content-Type: application/json
 
 ###
 # Update Profile - Update with invalid age range
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}
 Content-Type: application/json
 
@@ -449,7 +449,7 @@ Content-Type: application/json
 ###
 # Update Profile - User without profile/preference (should fail)
 # First create a user without completing profile
-POST {{port6011}}/auth/auth-login
+POST {{port8012}}/auth/auth-login
 {
   "email": "newuser@example.com",
   "fullname": "New User",
@@ -459,7 +459,7 @@ POST {{port6011}}/auth/auth-login
 @newUserToken = {{response.body.data.accessToken}}
 
 # Try to update profile (should fail because profile doesn't exist)
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: Bearer {{newUserToken}}
 Content-Type: application/json
 
@@ -470,7 +470,7 @@ Content-Type: application/json
 }
 
 # Complete the profile first
-POST {{port6011}}/auth/complete-profile
+POST {{port8012}}/auth/complete-profile
 Authorization: Bearer {{newUserToken}}
 Content-Type: application/json
 
@@ -501,7 +501,7 @@ Content-Type: application/json
 }
 
 # Now update should work
-PUT {{port6011}}/auth/profile
+PUT {{port8012}}/auth/profile
 Authorization: Bearer {{newUserToken}}
 Content-Type: application/json
 
@@ -513,5 +513,5 @@ Content-Type: application/json
 
 ###
 # Update Profile - Get updated profile to verify
-GET {{port6011}}/auth/profile
+GET {{port8012}}/auth/profile
 Authorization: {{ashRaisa}}

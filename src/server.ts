@@ -12,7 +12,7 @@ async function main() {
     console.log(
       "📊 BullMQ Dashboard at",
 
-      `http://localhost:${6011}/admin/queues`,
+      `http://localhost:${8012}/admin/queues`,
     );
   });
 
