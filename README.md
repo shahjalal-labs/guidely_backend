@@ -17,9 +17,9 @@
 **A LinkedIn‑style professional networking platform for mentors and mentees.**
 Connect, schedule, track progress, and communicate in real time.
 
-[Features](#-features) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [Architecture](#-architecture) • [API Overview](#-api-overview) • [📮 Postman Docs](https://documenter.getpostman.com/view/53860662/2sBXirj8eQ)
+[Features](#-features) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [Architecture](#-architecture) • [API Overview](#-api-overview) • [📮 Postman Docs](https://documenter.getpostman.com/view/53860662/2sBXirjoP3)
 
-> 📮 **API Documentation:** Full Postman collection available [here](https://documenter.getpostman.com/view/53860662/2sBXirj8eQ).
+> 📮 **API Documentation:** Full Postman collection available [here](https://documenter.getpostman.com/view/53860662/2sBXirjoP3).
 
 </div>
 
